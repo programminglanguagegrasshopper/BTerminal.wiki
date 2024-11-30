@@ -1,4 +1,4 @@
-## Welcome to the command documentation!<br>
+## Command docummentation<br>
 We can use commands to make BTerminal be used with these:
 
 `col <textcol> <bgcol>` - Changes the color of the console<br>
