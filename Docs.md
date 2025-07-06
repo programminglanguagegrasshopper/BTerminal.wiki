@@ -44,12 +44,14 @@ Below there is a list of all the commands, their respective uses and calls.<br>
 `WHOAMI` - Show the current user's name<br>
 `WRITE [] []` - Write text to a file<br>
 
-**Color table:**
+**Color table:<br>
 No K prefix/B prefix: Dark foreground color<br>
 No K prefix with B prefix: Bright foreground color<br>
 K prefix/no B prefix: Dark background color<br>
 K prefix/B prefix: Bright background color<br>
 
-- Hierarchy:
-   - K prefix
-   - B prefix
+- Hierarchy:<br>
+   - K prefix<br>
+   - B prefix<br>
+
+Feel free to distribute the code of the program anywhere.
